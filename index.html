@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHub - Присоединяйтесь к нашему Discord сообществу</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/512/5968/5968756.png">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#home" class="logo">
+                    <i class="fab fa-discord"></i>
+                    <span>GameHub</span>
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav class="nav-links" id="navLinks">
+                    <a href="#home">Главная</a>
+                    <a href="#features">Преимущества</a>
+                    <a href="#stats">Статистика</a>
+                    <a href="#join">Присоединиться</a>
+                    <a href="#about">О нас</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero секция -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content hidden">
+                <h1>Присоединяйтесь к нашему <span>Discord</span> сообществу</h1>
+                <p>Мы создали уникальное пространство для геймеров, где вы найдете единомышленников, сможете общаться, играть вместе и участвовать в захватывающих турнирах с призами.</p>
+                <a href="https://discord.gg/5nRdwfbM" target="_blank" class="cta-button" id="discordLink">
+                    <i class="fab fa-discord discord-icon"></i> Присоединиться к серверу
+                </a>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="stat-number" data-count="200">0</span>
+                        <span class="stat-label">Участников</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number" data-count="5">0</span>
+                        <span class="stat-label">Турниров</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="stat-number" data-count="24">0</span>
+                        <span class="stat-label">/7 онлайн</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title hidden">Почему стоит <span>присоединиться</span> к нам?</h2>
+            <p class="section-subtitle hidden">Наше Discord сообщество предлагает уникальные возможности для геймеров всех уровней</p>
+            
+            <div class="features-grid">
+                <div class="feature-card hidden">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Активное сообщество</h3>
+                    <p>Более 500 активных участников, готовых общаться, играть вместе и помогать друг другу. Найдите новых друзей по играм!</p>
+                </div>
+                
+                <div class="feature-card hidden">
+                    <div class="feature-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Турниры и события</h3>
+                    <p>Регулярные турниры по популярным играм с ценными призами. Участвуйте в еженедельных событиях и выигрывайте!</p>
+                </div>
+                
+                <div class="feature-card hidden">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Голосовые каналы</h3>
+                    <p>Качественные голосовые каналы для комфортного общения во времени игры. Поддержка высокой четкости звука.</p>
+                </div>
+                
+                <div class="feature-card hidden">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Полезные боты</h3>
+                    <p>Специальные Discord боты для музыки, модерации, игр и уведомлений о стримах. Автоматизация рутинных задач.</p>
+                </div>
+                
+                <div class="feature-card hidden">
+                    <div class="feature-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Игровые категории</h3>
+                    <p>Более 15 игровых категорий: от популярных AAA-тайтлов до инди-игр. Всегда есть с кем поиграть!</p>
+                </div>
+                
+                <div class="feature-card hidden">
+                    <div class="feature-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Призы и раздачи</h3>
+                    <p>Регулярные раздачи игр, внутриигровых предметов и мерча. Активность в сообществе вознаграждается!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <h2 class="section-title hidden">Наша <span>статистика</span> говорит сама за себя</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-item hidden">
+                    <div class="stat-circle">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-label">Активных участников</div>
+                </div>
+                
+                <div class="stat-item hidden">
+                    <div class="stat-circle">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="stat-number" data-count="365">0</div>
+                    <div class="stat-label">Дней в году онлайн</div>
+                </div>
+                
+                <div class="stat-item hidden">
+                    <div class="stat-circle">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="stat-number" data-count="25">0</div>
+                    <div class="stat-label">Турниров проведено</div>
+                </div>
+                
+                <div class="stat-item hidden">
+                    <div class="stat-circle">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="stat-number" data-count="1000">0</div>
+                    <div class="stat-label">Сообщений в день</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Как присоединиться -->
+    <section class="how-to-join" id="about">
+        <div class="container">
+            <h2 class="section-title hidden">Как <span>присоединиться</span> к сообществу?</h2>
+            <p class="section-subtitle hidden">Всего 3 простых шага отделяют вас от вступления в наше сообщество</p>
+            
+            <div class="steps">
+                <div class="step hidden">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fab fa-discord"></i>
+                    </div>
+                    <h3>Нажмите кнопку</h3>
+                    <p>Нажмите на кнопку "Присоединиться к серверу" вверху страницы</p>
+                </div>
+                
+                <div class="step hidden">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-user-check"></i>
+                    </div>
+                    <h3>Подтвердите вход</h3>
+                    <p>Авторизуйтесь через Discord и подтвердите, что вы не бот</p>
+                </div>
+                
+                <div class="step hidden">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-door-open"></i>
+                    </div>
+                    <h3>Начните общение</h3>
+                    <p>Прочитайте правила, представьтесь и начинайте общаться!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Призыв к действию -->
+    <section class="cta-section" id="join">
+        <div class="container">
+            <div class="cta-content hidden">
+                <h2>Готовы присоединиться?</h2>
+                <p>Нажмите на кнопку ниже, чтобы перейти на наш Discord сервер. Это займет всего несколько секунд, и вы окажетесь в самом сердце нашего игрового сообщества!</p>
+                <a href="https://discord.gg/5nRdwfbM" target="_blank" class="cta-button">
+                    <i class="fab fa-discord discord-icon"></i> Присоединиться сейчас
+                </a>
+                
+                <div class="timer hidden">
+                    <p>Следующий турнир начнется через:</p>
+                    <div class="timer-display">
+                        <div class="time-unit">
+                            <span id="days">00</span>
+                            <small>дней</small>
+                        </div>
+                        <div class="time-unit">
+                            <span id="hours">00</span>
+                            <small>часов</small>
+                        </div>
+                        <div class="time-unit">
+                            <span id="minutes">00</span>
+                            <small>минут</small>
+                        </div>
+                        <div class="time-unit">
+                            <span id="seconds">00</span>
+                            <small>секунд</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fab fa-discord"></i>
+                        <span>GameHub</span>
+                    </div>
+                    <p>Динамично развивающееся Discord сообщество для геймеров, где каждый найдет себе компанию для игр и интересного общения. Уже более 500 участников!</p>
+                    <div class="social-icons">
+                        <a href="https://discord.gg/5nRdwfbM/" target="_blank" class="social-icon">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-twitch"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#features">Преимущества</a></li>
+                        <li><a href="#stats">Статистика</a></li>
+                        <li><a href="#join">Присоединиться</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Игровые категории</h3>
+                    <ul>
+                        <li><a href="#">FPS игры</a></li>
+                        <li><a href="#">MOBA</a></li>
+                        <li><a href="#">MMORPG</a></li>
+                        <li><a href="#">Стратегии</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> support@gamehub-discord.com</li>
+                        <li><i class="fab fa-discord"></i> discord.gg/gamehub</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Онлайн сообщество</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; <span id="currentYear">2023</span> GameHub Discord Community. Все права защищены. | Присоединяйтесь к нашему серверу: <a href="https://discord.gg/5nRdwfbM">https://discord.gg/5nRdwfbM</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Наверх" -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Модальное окно для подтверждения -->
+    <div id="confirmationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-icon">
+                <i class="fab fa-discord"></i>
+            </div>
+            <h2>Вы переходите на Discord сервер</h2>
+            <p>Вы будете перенаправлены на сервер GameHub в Discord. Убедитесь, что у вас установлено приложение Discord или используйте веб-версию.</p>
+            <div class="modal-buttons">
+                <button id="cancelButton" class="btn-secondary">Отмена</button>
+                <button id="confirmButton" class="btn-primary">Перейти</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
